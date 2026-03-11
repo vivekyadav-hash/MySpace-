@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Katibeh&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kavivanar&display=swap');
+
+
+
+.katibeh-regular {
+  font-family: "Katibeh", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  width:80px;
+  border-radius: 48%;
+}
+
+
+.nav-options{
+  font-family: "Kavivanar", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 25px;
+  margin-left: 550px;
+}
+.options{
+  margin-left:40px;
+}
